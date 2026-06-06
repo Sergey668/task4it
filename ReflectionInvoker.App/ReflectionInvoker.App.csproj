@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>ReflectionInvoker.App</RootNamespace>
+    <AssemblyName>ReflectionInvoker.App</AssemblyName>
+  </PropertyGroup>
+
+  <!-- Ссылка нужна лишь для того, чтобы Lighting.Models.dll оказалась рядом
+       с программой (для пути по умолчанию). Сам поиск классов выполняется
+       рефлексией по имени интерфейса, без использования типов из ссылки. -->
+  <ItemGroup>
+    <ProjectReference Include="..\Lighting.Models\Lighting.Models.csproj" />
+  </ItemGroup>
+
+</Project>
